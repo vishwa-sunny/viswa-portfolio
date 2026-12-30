@@ -1,6 +1,6 @@
 # Manyamolla Viswa Teja Reddy
 
-[View my portfolio](https://vishwa-sunny.github.io/)
+[View my portfolio](https://vishwa-sunny.github.io/viswa-portfolio/)
 
 I’m a computer science student at Hyderabad Institute of Technology and Management specialising in AI and machine learning. This portfolio covers my studies, internships, technical projects, training, hackathons and community service.
 
