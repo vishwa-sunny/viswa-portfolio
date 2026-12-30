@@ -148,6 +148,10 @@ dd{font-weight:470;color:var(--body)}
 .ending,footer .wrap{justify-content:space-between;gap:30px}
 .ending>div:first-child{max-width:540px}
 .ending .actions{flex-shrink:0}
+.contact-links{display:flex;flex-wrap:wrap;gap:0 26px;margin-top:18px;font-style:normal;font-weight:650}
+.contact-links a{display:inline-flex;align-items:center;gap:9px;min-height:44px;min-width:0;font-size:clamp(.88rem,2vw,1rem)}
+.contact-links span{overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#19191555;transition:text-decoration-color .2s}
+.contact-links a:hover span,.contact-links a:focus-visible span{text-decoration-color:currentColor}
 footer .wrap{border-top:1px solid #19191533;min-height:84px;font-size:.94rem}
 footer a{gap:8px;white-space:nowrap}
 footer svg{transform:rotate(180deg)}
