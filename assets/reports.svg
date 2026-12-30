@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280" color="#f7c1d6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <radialGradient id="bg" r=".78"><stop stop-color="#805074"/><stop offset="1" stop-color="#4a2d49"/></radialGradient>
+    <radialGradient id="glow"><stop stop-color="#fff094"/><stop offset="1" stop-color="#ffa735" stop-opacity="0"/></radialGradient>
+    <linearGradient id="metal" x2="1" y2="1"><stop stop-color="#f7c1d6"/><stop offset="1" stop-color="#805074"/></linearGradient>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r=".85" fill="#fff" stroke="none"/></pattern>
+  </defs>
+  <path fill="url(#bg)" stroke="none" d="M0 0h480v280H0z"/>
+  <path fill="url(#grid)" opacity=".18" stroke="none" d="M0 0h480v280H0z"/>
+
+    <g opacity=".33"><path d="M-150 0l-90 101 53 42-95 137M0 -50l150 33 74-33 256 61"/><path d="M-80 0l-90 101 53 42-95 137M0 -14l150 33 74-33 256 61"/><path d="M-10 0l-90 101 53 42-95 137M0 22l150 33 74-33 256 61"/><path d="M60 0l-90 101 53 42-95 137M0 58l150 33 74-33 256 61"/><path d="M130 0l-90 101 53 42-95 137M0 94l150 33 74-33 256 61"/><path d="M200 0l-90 101 53 42-95 137M0 130l150 33 74-33 256 61"/><path d="M270 0l-90 101 53 42-95 137M0 166l150 33 74-33 256 61"/><path d="M340 0l-90 101 53 42-95 137M0 202l150 33 74-33 256 61"/><path d="M410 0l-90 101 53 42-95 137M0 238l150 33 74-33 256 61"/><path d="M480 0l-90 101 53 42-95 137M0 274l150 33 74-33 256 61"/><path d="M550 0l-90 101 53 42-95 137M0 310l150 33 74-33 256 61"/><path d="M620 0l-90 101 53 42-95 137M0 346l150 33 74-33 256 61"/></g>
+    <g transform="translate(147 45) rotate(-6 89 95)">
+     <rect width="180" height="196" rx="14" fill="#462c47" stroke-width="3"/>
+     <rect x="20" y="21" width="140" height="85" rx="8" fill="url(#metal)"/>
+     <circle cx="48" cy="45" r="9" fill="#fff4cf" stroke="none"/>
+     <path d="m24 98 41-31 25 18 34-28 33 35" stroke-width="5"/>
+     <path d="M24 132h132M24 152h132M24 172h85" stroke-width="4"/>
+    </g>
+    <g transform="translate(330 153) scale(1.04)"><path d="M0 0C-8-12-45-45-45-77a45 45 0 0 1 90 0C45-45 8-12 0 0Z" stroke="#ffefcb" fill="#efa960" stroke-width="3.5"/><circle cy="-77" r="17" fill="#fff7db" stroke="#ad673e" stroke-width="3"/></g>
+</svg>

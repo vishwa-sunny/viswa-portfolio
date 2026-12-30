@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280" color="#a3dafa" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <radialGradient id="bg" r=".78"><stop stop-color="#33549b"/><stop offset="1" stop-color="#16305b"/></radialGradient>
+    <radialGradient id="glow"><stop stop-color="#fff094"/><stop offset="1" stop-color="#ffa735" stop-opacity="0"/></radialGradient>
+    <linearGradient id="metal" x2="1" y2="1"><stop stop-color="#a3dafa"/><stop offset="1" stop-color="#33549b"/></linearGradient>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r=".85" fill="#fff" stroke="none"/></pattern>
+  </defs>
+  <path fill="url(#bg)" stroke="none" d="M0 0h480v280H0z"/>
+  <path fill="url(#grid)" opacity=".18" stroke="none" d="M0 0h480v280H0z"/>
+
+  <g stroke-width="1.4" opacity=".74">
+    <path d="M0 40h78l68 68h56m-202 7h78l34 34h63M0 228h99l38-38h65m278-139h-84l-42 42h-64m190 115h-45l-65-65h-82m192 112H377l-75-75" />
+    <path d="M156 15v30l38 38m180 197v-42l-48-48M107 280v-33l47-47" stroke-dasharray="4 6"/>
+    <circle cx="78" cy="40" r="5" fill="currentColor"/><circle cx="78" cy="115" r="5" fill="currentColor"/><circle cx="99" cy="228" r="5" fill="currentColor"/><circle cx="396" cy="51" r="5" fill="currentColor"/><circle cx="435" cy="208" r="5" fill="currentColor"/><circle cx="377" cy="255" r="5" fill="currentColor"/><circle cx="107" cy="247" r="5" fill="currentColor"/><circle cx="156" cy="45" r="5" fill="currentColor"/><circle cx="374" cy="238" r="5" fill="currentColor"/>
+  </g>
+  <circle cx="240" cy="140" r="108" stroke-dasharray="1 9" stroke-width="3"/>
+  <path d="M240 47q48 28 80 31-1 112-80 154-79-42-80-154 32-3 80-31Z" fill="url(#metal)" stroke="#e3f6ff" stroke-width="3.3"/>
+  <path d="M240 62q41 24 66 27-2 89-66 127-64-38-66-127 25-3 66-27Z" fill="#182f51"/>
+  <path d="M240 62v154q64-38 66-127-25-3-66-27Z" stroke="none" fill="#254474"/>
+  <path d="m209 137 21 21 43-46" stroke-width="11" stroke="#ffdc68"/>
+</svg>

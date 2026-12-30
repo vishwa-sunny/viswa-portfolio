@@ -1,0 +1,24 @@
+# Manyamolla Viswa Teja Reddy
+
+[View my portfolio](https://vishwa-sunny.github.io/)
+
+I’m a computer science student at Hyderabad Institute of Technology and Management specialising in AI and machine learning. This portfolio covers my studies, internships, technical projects, training, hackathons and community service.
+
+## Run locally
+
+The portfolio uses HTML, CSS and JavaScript. It works without a build step or API keys.
+
+```sh
+python3 -m http.server 3000 --bind 127.0.0.1
+```
+
+Open [localhost on port 3000](http://localhost:3000/).
+
+## Project structure
+
+- `index.html` contains the profile, journey sections, project details and achievements.
+- `style.css` defines the responsive layout, light and dark themes, and hover effects.
+- `portfolio.js` handles navigation, filters, dialogs and the lighting simulation.
+- `assets/` contains the portrait, project illustrations and DM Sans, with its SIL Open Font License.
+
+GitHub Pages serves the root of the `main` branch. The portfolio and résumé are static files.
