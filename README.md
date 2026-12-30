@@ -21,4 +21,4 @@ Open [localhost on port 3000](http://localhost:3000/).
 - `portfolio.js` handles navigation, filters, dialogs and the lighting simulation.
 - `assets/` contains the portrait, project illustrations and DM Sans, with its SIL Open Font License.
 
-GitHub Pages serves the root of the `main` branch. The portfolio and résumé are static files.
+GitHub Pages serves the root of the `gh-pages` branch. For future updates, commit changes to `main` and push the same revision to `gh-pages` with `git push origin main:gh-pages`.
