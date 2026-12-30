@@ -1,6 +1,6 @@
 # Manyamolla Viswa Teja Reddy
 
-[View my portfolio](https://vishwa-sunny.github.io/viswa-portfolio/)
+[View my portfolio](https://viswa-teja-reddy.goofyturnip128.chatgpt.site) · [Read my résumé](./Viswa-Teja-Reddy-Resume.pdf)
 
 I’m a computer science student at Hyderabad Institute of Technology and Management specialising in AI and machine learning. This portfolio covers my studies, internships, technical projects, training, hackathons and community service.
 
@@ -21,4 +21,8 @@ Open [localhost on port 3000](http://localhost:3000/).
 - `portfolio.js` handles navigation, filters, dialogs and the lighting simulation.
 - `assets/` contains the portrait, project illustrations and DM Sans, with its SIL Open Font License.
 
-GitHub Pages serves the root of the `gh-pages` branch. For future updates, commit changes to `main` and push the same revision to `gh-pages` with `git push origin main:gh-pages`.
+## Publishing
+
+[GitHub Pages](https://vishwa-sunny.github.io/viswa-portfolio/) uses the root of the `gh-pages` branch. For future updates, commit changes to `main` and push the same revision to `gh-pages` with `git push origin main:gh-pages`.
+
+The portfolio link above opens a separately published copy on ChatGPT Sites. Updates to GitHub Pages do not automatically update that copy.
